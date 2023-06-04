@@ -2,7 +2,7 @@
 
 Este é um projeto desenvolvido por alunos da disciplina de Programação Comercial do curso de Análise e Desenvolvimento de Sistemas do Instituto Federal do Piauí (IFPI), que tem como objetivo fazer o gerenciamento de dados da Federação Piauiense de Judô.
 
-Nele, foram aplicados os conceitos e técnicas da disciplina de Simulação e Teste de Software do [Centro Universitário FEI](https://portal.fei.edu.br/ciencia-da-computacao).
+Nele foram aplicados os conceitos e técnicas da disciplina de Simulação e Teste de Software do [Centro Universitário FEI](https://portal.fei.edu.br/ciencia-da-computacao).
 
 Link do projeto original: https://github.com/aecio/JitaKyoei.
 
