@@ -1,6 +1,16 @@
+## Diagrama de Casos de Uso
+
+A imagem abaixo representa o diagrama de casos de uso do Sistema de Judocas.
+
+<img src="https://github.com/gishiki7/Sistema-de-Judocas/blob/d782acc6c1f967f1f04045ced4b6b66a04e32bf3/wiki/UseCaseDiagram.png">
+
+---
+
 ## Especificações de Casos de Uso
 
-|Caso de Uso|UC01 - Adicionar Aluno|
+### UC01 - Adicionar aluno
+
+|Caso de Uso|UC01 - Adicionar aluno|
 | :- | :- |
 |Descrição|Insere as informações do aluno no sistema.|
 |Ator|Secretário|
@@ -11,7 +21,9 @@
 
 ---
 
-|Caso de Uso|UC02 - Buscar Aluno|
+### UC02 - Buscar aluno
+
+|Caso de Uso|UC02 - Buscar aluno|
 | :- | :- |
 |Descrição|Pesquisa por alunos cadastrados no sistema.|
 |Ator|Secretário|
@@ -22,7 +34,9 @@
 
 ---
 
-|Caso de Uso|UC03 – Atualizar Aluno|
+### UC03 – Atualizar aluno
+
+|Caso de Uso|UC03 – Atualizar aluno|
 | :- | :- |
 |Descrição|Atualiza os dados pessoais de um aluno previamente cadastrado no sistema.|
 |Ator|Secretário|
@@ -32,8 +46,9 @@
 |Pós-condições||
 
 ---
+### UC04 – Apagar aluno
 
-|Caso de Uso|UC04 – Apagar Aluno|
+|Caso de Uso|UC04 – Apagar aluno|
 | :- | :- |
 |Descrição|Apaga o registro de um aluno do sistema.|
 |Ator|Secretário|
@@ -44,7 +59,9 @@
 
 ---
 
-|Caso de Uso|UC05 - Adicionar Professor|
+### UC05 - Adicionar professor
+
+|Caso de Uso|UC05 - Adicionar professor|
 | :- | :- |
 |Descrição|Registra um professor no sistema.|
 |Ator|Secretário|
@@ -55,7 +72,9 @@
 
 ---
 
-|Caso de Uso|UC06 - Buscar Professor|
+### UC06 - Buscar professor
+
+|Caso de Uso|UC06 - Buscar professor|
 | :- | :- |
 |Descrição|Pesquisa por professores cadastrados no sistema.|
 |Ator|Secretário|
@@ -66,7 +85,9 @@
 
 ---
 
-|Caso de Uso|UC07 – Atualizar Professor|
+### UC07 – Atualizar professor
+
+|Caso de Uso|UC07 – Atualizar professor|
 | :- | :- |
 |Descrição|Atualiza os dados pessoais de um professor previamente cadastrado no sistema.|
 |Ator|Secretário|
@@ -77,7 +98,9 @@
 
 ---
 
-|Caso de Uso|UC08 – Apagar Professor|
+### UC08 – Apagar professor
+
+|Caso de Uso|UC08 – Apagar professor|
 | :- | :- |
 |Descrição|Apaga o registro de um professor do sistema.|
 |Ator|Secretário|
@@ -89,7 +112,9 @@
 
 ---
 
-|Caso de Uso|UC09 - Adicionar Entidade|
+### UC09 - Adicionar entidade
+
+|Caso de Uso|UC09 - Adicionar entidade|
 | :- | :- |
 |Descrição|Registra uma Entidade no sistema.|
 |Ator|Secretário|
@@ -100,7 +125,9 @@
 
 ---
 
-|Caso de Uso|UC10 - Buscar Entidade|
+### UC10 - Buscar entidade
+
+|Caso de Uso|UC10 - Buscar entidade|
 | :- | :- |
 |Descrição|Pesquisa por entidades cadastradas no sistema.|
 |Ator|Secretário|
@@ -111,7 +138,9 @@
 
 ---
 
-|Caso de Uso|UC11 – Atualizar Entidade|
+### UC11 – Atualizar entidade
+
+|Caso de Uso|UC11 – Atualizar entidade|
 | :- | :- |
 |Descrição|Atualiza os dados de uma Entidade previamente cadastrada no sistema.|
 |Ator|Secretário|
@@ -122,7 +151,9 @@
 
 ---
 
-|Caso de Uso|UC12 – Apagar Entidade|
+### UC12 – Apagar entidade
+
+|Caso de Uso|UC12 – Apagar entidade|
 | :- | :- |
 |Descrição|Apaga o registro de uma entidade do sistema.|
 |Ator|Secretário|
