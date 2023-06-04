@@ -1,11 +1,3 @@
-## Diagrama de Casos de Uso
-
-A imagem abaixo representa o diagrama de casos de uso do Sistema de Judocas.
-
-<img src="">
-
----
-
 ## Especificações de Casos de Uso
 
 |Caso de Uso|UC01 - Adicionar Aluno|
